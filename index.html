@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Booking Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- LEFT SIDE -->
+         <div class="left">
+            <div class="left-content">
+                <h1>Explore the Kashmir Valley</h1>
+                <p>
+                    Book your dream vacation with us.
+                    Easy booking, best prices, and unforgettable experiences await you in the breathtaking Kashmir Valley. Whether you're seeking serene landscapes, vibrant culture, or thrilling adventures, we have the perfect package for you. Start your journey today and create memories that will last a lifetime.
+                </p>
+            </div>
+         </div>
+
+         <!-- RIGHT SIDE -->
+         <div class="right">
+            <h2>Book Your Trip</h2>
+            <form id="booking-form" novalidate>
+                <div class="row">
+                    <div class="input-group">
+                        <label for="first-name">First Name <span aria-hidden="true">*</span></label>
+                        <input type="text" id="first-name" name="firstName" placeholder="Enter first name" required aria-required="true">
+                    </div>
+                    <div class="input-group">
+                        <label for="last-name">Last Name <span aria-hidden="true">*</span></label>
+                        <input type="text" id="last-name" name="lastName" placeholder="Enter last name" required aria-required="true">
+                    </div>
+                </div>
+
+                <div class="row">
+                    <div class="input-group">
+                        <label for="email">Email <span aria-hidden="true">*</span></label>
+                        <input type="email" id="email" name="email" placeholder="you@example.com" required aria-required="true">
+                    </div>
+                    <div class="input-group">
+                        <label for="phone-number">Phone Number</label>
+                        <input type="tel" id="phone-number" name="phone" placeholder="+91 70000 00000" pattern="[+0-9\s()-]{7,}" aria-describedby="phone-help">
+                        <small id="phone-help">Include country code for best results.</small>
+                    </div>
+                </div>
+
+                <div class="row">
+                    <div class="input-group">
+                        <label for="destination">Destination</label>
+                        <select id="destination" name="destination">
+                            <option value="" disabled selected>Select destination</option>
+                            <option value="pahalgam">Pahalgam</option>
+                            <option value="yusmarg">Yusmarg</option>
+                            <option value="gulmarg">Gulmarg</option>
+                            <option value="sonamarg">Sonamarg</option>
+                            <option value="doodhpathri">Doodhpathri</option>
+                        </select>
+                    </div>
+                    <div class="input-group">
+                        <label for="trekking">Trekking Sites</label>
+                        <select id="trekking" name="trekking">
+                            <option value="" disabled selected>Select Trek</option>
+                            <option value="tarsar-marsar">Tarsar Marsar Trek</option>
+                            <option value="kashmir-great-lakes">Kashmir Great Lakes Trek</option>
+                            <option value="aru-valley">Aru Valley Trek</option>
+                            <option value="kounsarnag">Kounsarnag Trek</option>
+                            <option value="margan-top">Margan Top Trek</option>
+                            <option value="tulian">Tulian Lake Trek</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="row">
+                    <div class="input-group">
+                        <label for="travelers">Number of Travelers</label>
+                        <input type="number" min="1" id="travelers" name="travelers" placeholder="1" value="1">
+                    </div>
+                    <div class="input-group">
+                        <label for="departure">Departure Date <span aria-hidden="true">*</span></label>
+                        <input type="date" required id="departure" name="departure">
+                    </div>
+                </div>
+
+                <div class="row">
+                    <div class="input-group">
+                        <label for="return">Return Date <span aria-hidden="true">*</span></label>
+                        <input type="date" required id="return" name="return">
+                    </div>
+                    <div class="input-group">
+                        <label for="special-requests">Special Requests</label>
+                        <textarea rows="3" id="special-requests" name="notes" placeholder="Any special requests or accessibility needs"></textarea>
+                    </div>
+                </div>
+
+                <div class="actions">
+                    <button type="submit" class="btn-primary">Book Now</button>
+                    <button type="reset" class="btn-tertiary">Reset</button>
+                </div>
+                <div id="form-message" role="status" aria-live="polite" class="form-message" hidden></div>
+            </form>
+         </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
